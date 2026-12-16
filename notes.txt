@@ -1,0 +1,37 @@
+why loops 
+loops are used to execute a block of code repeatedly until a given condition become false 
+
+
+for loop 
+while loop 
+do-while loop 
+
+Enhanced for loop (for-Each );
+
+
+syntax of for loop 
+
+for (initialization; condition; update) {
+    code to execute
+}
+
+
+initialization; 
+while(condition) {
+    code to execute;
+    update;
+}
+
+
+initialization;
+do {
+    code to execute;
+    update;
+} while(condition);
+
+
+
+break => it terminates the loop immediately 
+
+
+continue => skip the current iteration and moves on te next iteration
