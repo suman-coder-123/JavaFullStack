@@ -1,8 +1,8 @@
-import java.util.Scanner;
+// import java.util.Scanner;
 
-public class Main {
-    public static void main(String[] args) {
-        System.out.println("hello world");
+// public class Main {
+//     public static void main(String[] args) {
+//         System.out.println("hello world");
 
         // for (int i=1; i<=10; i++) {
         //     System.out.println(i);
@@ -45,7 +45,7 @@ public class Main {
         // }
 
 
-                Scanner sc = new Scanner(System.in);
+                // Scanner sc = new Scanner(System.in);
 
 
         // print reverse counting 100 to 1 
@@ -388,16 +388,16 @@ public class Main {
 
 
 
-    for(int i=1; i<=5; i++) {
-        for(int j=1; j<=5; j++) {
-            if (i==j || i+j==6) {
-                System.out.print("*");
-            } else {
-                System.out.print( " ");
-            }
-        }
-        System.out.println();
-    }
+    // for(int i=1; i<=5; i++) {
+    //     for(int j=1; j<=5; j++) {
+    //         if (i==j || i+j==6) {
+    //             System.out.print("*");
+    //         } else {
+    //             System.out.print( " ");
+    //         }
+    //     }
+    //     System.out.println();
+    // }
 
 
 
@@ -409,66 +409,115 @@ public class Main {
 
 
 
+//     }
+//  }
+
+
+// default value String = null , int = 0 , double = 0.0
+
+// method overloading  => mutliple methods of same name with different parameters 
+
+
+
+/**
+ * Main
+ */
+public class Main {
+
+    // declaration 
+
+
+    // static int Largest(int a , int b) {
+    //     if (a>b) {
+    //         return a ;
+    //     } else {
+    //         return b;
+    //     }
+    // }
+
+
+    // static int calculateFee (int tuition) {
+    //     return tuition;
+    // }
+
+    // static int calculateFee(int tuition , int transport) {
+    //     return tuition + transport;
+    // }
+
+
+    //  static int calculateFee(int tuition , int transport , int hostel) {
+    //     return tuition + transport + hostel;
+    // }
 
 
 
 
+    // static void show(int a ) {
+    //     System.out.println("integer : " + a);
+    // }
+
+    // static void show(double a) {
+    //     System.out.println("double : " + a);
+    // }
+
+    // static void show(String a) {
+    //     System.out.println("String : " + a);
+    // }
+
+
+    // static void display(int a , String b) {
+    //     System.out.println(a + "  " + b);
+    // }
+
+    // static void display(String a , int b) {
+    //     System.out.println(a + "  " + b);
+    // }
+
+
+    // static void print (int n) {
+    //     if (n>5) {
+    //         return ;
+    //     }
+
+    //     System.out.println(n);
+
+    //     print(n+1);
+    // }
 
 
 
+    static void show (int n) {
+        if (n == 0) {
+            return ;
+        }
+
+        System.out.println(n);
+        show(n-1);
+    }
+
+    public static void main(String[] args) {
+        // System.out.println(Largest(23, 77));
+
+        // System.out.println(calculateFee(12000 , 20000 , 3000));
+
+        // show(null);
+        // show(0);
+        // show(99.5);
 
 
+        // display("suman", 10);
+        // display(12, "riya");
 
 
+        // print(2);
+        // print(6);
 
-
-
-
-
-
-
-
-
-
-
-
-
-        
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-       
-
-
-
-
-
+        show(4);
 
 
 
 
 
     }
- }
+
+}
