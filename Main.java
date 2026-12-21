@@ -422,7 +422,7 @@
 /**
  * Main
  */
-public class Main {
+// public class Main {
 
     // declaration 
 
@@ -486,16 +486,16 @@ public class Main {
 
 
 
-    static void show (int n) {
-        if (n == 0) {
-            return ;
-        }
+    // static void show (int n) {
+    //     if (n == 0) {
+    //         return ;
+    //     }
 
-        System.out.println(n);
-        show(n-1);
-    }
+    //     System.out.println(n);
+    //     show(n-1);
+    // }
 
-    public static void main(String[] args) {
+    // public static void main(String[] args) {
         // System.out.println(Largest(23, 77));
 
         // System.out.println(calculateFee(12000 , 20000 , 3000));
@@ -512,12 +512,132 @@ public class Main {
         // print(2);
         // print(6);
 
-        show(4);
+//         show(4);
+
+
+
+
+
+//     }
+
+// }
+
+
+
+
+/////////////////////// Array  => we can stored multipe value of same data type in a single variable 
+
+
+/**
+ * Main
+ */
+public class Main {
+
+    public static void main(String[] args) {
+        // int[] arr = {10 , 12 , 13 ,14 };
+
+        // System.out.println(arr[0]);
+        // System.out.println(arr[1]);
+        // System.out.println(arr[2]);
+        // System.out.println(arr[3]);
+
+
+        // for(int i=0; i<arr.length; i++) {
+        //     System.out.println(arr[i]);
+        // }
+
+
+        // int [] arr;
+
+        // arr = new int[] {10 , 20 , 30 , 40 , 50};
+
+        // System.out.println(arr[2]);
+
+
+
+        /// sum of the array 
+        /// largest no the array 
+        /// smallest no the array 
+        /// print the reverse array 
+        /// count the even and odd no in the array 
+    
+
+        // int[] arr = {10 , 20 , 30 , 40 , 50 , 60};
+
+        // int start = 0;
+        // int end = arr.length-1;
+
+        // while (start < end) {
+        //     int temp = arr[start];
+        //     arr[start] =  arr[end];
+        //     arr[end] = temp;
+        //     start++;
+        //     end--;
+        // }
+
+        // for (int i=0; i<arr.length; i++) {
+        //     System.out.print(arr[i] + " ");
+        // }
+
+
+        /// search an element in an array 
+        
+
+        int[] arr = {10 , 20 , 30 , 40 , 50 , 60};
+
+
+        int search = 40;
+        boolean found = false;
+
+        for (int i=0; i<arr.length; i++) {
+            if (arr[i] == search) {
+                found = true;
+                System.out.println("element found at index " + i);
+                break;
+            }
+        }
+        if (!found) {
+            System.out.println("element not found ");
+        }
+
+
+      
+
+         
+         
+         
+
+
+        
+
 
 
 
 
 
     }
-
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
