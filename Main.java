@@ -528,6 +528,8 @@
 /////////////////////// Array  => we can stored multipe value of same data type in a single variable 
 
 
+import java.util.Arrays;
+
 /**
  * Main
  */
@@ -583,30 +585,177 @@ public class Main {
         /// search an element in an array 
         
 
-        int[] arr = {10 , 20 , 30 , 40 , 50 , 60};
+        // int[] arr = {10 , 20 , 30 , 40 , 50 , 60};
 
 
-        int search = 40;
-        boolean found = false;
+        // int search = 40;
+        // boolean found = false;
 
-        for (int i=0; i<arr.length; i++) {
-            if (arr[i] == search) {
-                found = true;
-                System.out.println("element found at index " + i);
-                break;
-            }
-        }
-        if (!found) {
-            System.out.println("element not found ");
-        }
+        // for (int i=0; i<arr.length; i++) {
+        //     if (arr[i] == search) {
+        //         found = true;
+        //         System.out.println("element found at index " + i);
+        //         break;
+        //     }
+        // }
+        // if (!found) {
+        //     System.out.println("element not found ");
+        // }
 
 
+// 2d array => row and column 
       
 
-         
-         
+// int[][] arr = { {1,2,3,4} , {5,6,7,8}};
+
+// 1 2 3 4 
+// 5 6 7 8
+
+
+// System.out.println(arr[0][0]);
+// System.out.println(arr[0][1]);
+// System.out.println(arr[0][2]);
+// System.out.println(arr[0][3]);
+
+
+// System.out.println(arr[1][0]);
+// System.out.println(arr[1][1]);
+// System.out.println(arr[1][2]);
+// System.out.println(arr[1][3]);
+
+
+// for(int i=0; i<arr.length; i++) {
+//     for (int j=0; j<arr[i].length; j++) {
+//         System.out.print(arr[i][j]  + " ");
+//     }
+//     System.out.println();
+// }
+       
+
+
+/// sum of the column 
+// int [][] arr = {
+//     {10 , 20 , 30 , 40},
+//     {11 , 22 , 33 , 44},
+//     {12 ,23, 45 , 67}
+// };
+
+
+// for (int j=0; j<arr[0].length; j++) {
+//     int sum = 0;
+//     for (int i=0; i<arr.length;i++) {
+//         sum += arr[i][j];
+//     }
+//     System.out.println("column " + (j+1) + " Sum = " + sum);
+// }
+
+
+// int [][] arr = {
+//     {10 , 20 , 30 , 40},
+//     {11 , 22 , 33 , 44},
+//     {12 ,23, 45 , 67}
+// };
+ 
+
+// for (int i=0; i<arr.length; i++) {
+//     int sum = 0;
+//     for (int j=0; j<arr[i].length;j++) {
+//         sum += arr[i][j];
+//     }
+//     System.out.println("column " + (i+1) + " Sum = " + sum);
+// }
+
+
+
+// method of array 
+
+
+// int[] arr = {10 , 20 , 30 , 40};
+
+// System.out.println(Arrays.toString(arr));
+
+
+// sort => convert into ascending order 
+
+
+// int[] arr = {23,1,34,56,2,67,4,9};
+// Arrays.sort(arr);
+
+// System.out.println(Arrays.toString(arr));
+
+
+// BinarySearch () => find the index of an element sorted array 
+
+
+// int[] arr = {2,3,4,6,12,45};
+
+// int result = Arrays.binarySearch(arr, 12);
+
+// System.out.println(result);
+
+
+// int[] a = {10 , 20 , 30 };
+// int[] b = {10 , 20 , 30 };
+
+// System.out.println(Arrays.equals(a, b));
+
+
+
+// int[] arr = {10 , 20 , 30 };
+
+// int[] arr1 = Arrays.copyOf(arr, 5);
+
+// System.out.println(Arrays.toString(arr1));
+
+
+// fill => fill all array positions with the same value 
+
+// int[] arr = new int[5];
+
+// Arrays.fill(arr, 100);
+
+// System.out.println(Arrays.toString(arr));
+
+
+
+// copyOfRange => selected range of element 
+
+
+// int[] arr = {10 , 20 , 30 , 40 , 50 , 60 ,70};
+
+// int[] result = Arrays.copyOfRange(arr, 1, 4);
+
+// System.out.println(Arrays.toString(result));
+
          
 
+// int[][] arr1 = {
+//     {10 , 20}, 
+//     {30 , 40}
+// };
+
+
+// System.out.println(Arrays.deepToString(arr1));
+
+
+
+int[] arr = {10 , 2 , 34 , 5 , 78, 9};
+
+for (int i=0; i<arr.length-1; i++) {
+    for (int j=0; j<arr.length-1-i; j++){
+        if (arr[j] > arr[j+1]) {
+            int temp = arr[j];
+            arr[j] = arr[j+1];
+            arr[j+1] = temp;
+        }
+    }
+}
+
+System.out.println("sorted array ");
+
+for (int i=0; i<arr.length; i++) {
+    System.out.print(arr[i] + " ");
+}
 
         
 
