@@ -739,23 +739,164 @@ public class Main {
 
 
 
-int[] arr = {10 , 2 , 34 , 5 , 78, 9};
+// int[] arr = {10 , 2 , 34 , 5 , 78, 9};
 
-for (int i=0; i<arr.length-1; i++) {
-    for (int j=0; j<arr.length-1-i; j++){
-        if (arr[j] > arr[j+1]) {
-            int temp = arr[j];
-            arr[j] = arr[j+1];
-            arr[j+1] = temp;
-        }
+// for (int i=0; i<arr.length-1; i++) {
+//     for (int j=0; j<arr.length-1-i; j++){
+//         if (arr[j] > arr[j+1]) {
+//             int temp = arr[j];
+//             arr[j] = arr[j+1];
+//             arr[j+1] = temp;
+//         }
+//     }
+// }
+
+// System.out.println("sorted array ");
+
+// for (int i=0; i<arr.length; i++) {
+//     System.out.print(arr[i] + " ");
+// }
+
+
+
+
+// String => a sequence of character  , it contains alphabet , number , special character , spaces , combinations , but with " "
+// string is immutable 
+
+
+// String name = "java class";
+// System.out.println(name);
+
+
+// String age = "20";
+// System.out.println(age);
+
+
+// String myName = new String("suman");
+
+// System.out.println(myName);
+
+
+
+String name = "java";
+ name = name.concat(" programming");
+System.out.println(name);
+
+
+// length() => total no of character in the string 
+
+
+String para = "this is my java class";
+
+System.out.println(para.length());
+
+
+// charAt () => return a character at a particular index 
+
+String subject = "Java";
+
+System.out.println(subject.charAt(1));
+
+
+// toUpperCase() => convert into uppercase 
+
+
+System.out.println(subject.toUpperCase());
+
+
+// toLowerCase() => convert into lowercase 
+
+
+System.out.println(subject.toLowerCase());
+
+
+// trim() => remove space from start and end 
+
+String city = " jaipur course ";
+System.out.println(city.trim());    
+System.out.println(city.length());
+
+System.out.println(city.strip());
+System.out.println(city.length());
+
+
+// equals() => compare two strings by their content 
+
+String a = "java";
+String b = "JAVA";
+
+System.out.println(a.equals(b));
+
+// equalsIgnoreCase() => avoid uppercase and lowercase differences 
+
+System.out.println(a.equalsIgnoreCase(b));
+
+// contains => check the characer is available or not 
+
+
+String course = "java full stack";
+System.out.println(course.contains("full"));
+
+System.out.println(course.contains("python"));
+
+
+
+// startsWith() => start with this 
+// endsWith() => end with this 
+
+String email = "student@gmail.com";
+
+System.out.println(email.startsWith("suman"));
+System.out.println(email.endsWith(".com"));
+
+
+// indexOf => to find the endex 
+System.out.println(email.indexOf("m"));
+
+// lastIndexOf => last index 
+
+System.out.println(email.lastIndexOf("m"));
+
+// substring => portion of the string 
+
+System.out.println(email.substring(8));
+
+// substring(startindex ,  lastindex);
+
+System.out.println(email.substring(7 , 16));
+
+// replace => 
+
+    System.out.println(email.replace("student" , "suman"));
+
+
+    // split => break a string into mutliple parts 
+
+    String data = "java,python,react,node";
+    String[] result = data.split(",");
+
+    for (int i=0; i<result.length; i++) {
+        System.out.println(result[i]);
     }
-}
 
-System.out.println("sorted array ");
 
-for (int i=0; i<arr.length; i++) {
-    System.out.print(arr[i] + " ");
-}
+    // isEmpty () , isBlack()
+
+    String c = "";
+    String d = "    ";
+
+    System.out.println(c.isEmpty());
+    System.out.println(d.isEmpty());
+    System.out.println(d.isBlank());
+    System.out.println(c.isBlank());
+
+
+
+
+
+
+
+
 
         
 
