@@ -778,117 +778,199 @@ public class Main {
 
 
 
-String name = "java";
- name = name.concat(" programming");
-System.out.println(name);
+// String name = "java";
+//  name = name.concat(" programming");
+// System.out.println(name);
 
 
-// length() => total no of character in the string 
+// // length() => total no of character in the string 
 
 
-String para = "this is my java class";
+// String para = "this is my java class";
 
-System.out.println(para.length());
-
-
-// charAt () => return a character at a particular index 
-
-String subject = "Java";
-
-System.out.println(subject.charAt(1));
+// System.out.println(para.length());
 
 
-// toUpperCase() => convert into uppercase 
+// // charAt () => return a character at a particular index 
+
+// String subject = "Java";
+
+// System.out.println(subject.charAt(1));
 
 
-System.out.println(subject.toUpperCase());
+// // toUpperCase() => convert into uppercase 
 
 
-// toLowerCase() => convert into lowercase 
+// System.out.println(subject.toUpperCase());
 
 
-System.out.println(subject.toLowerCase());
+// // toLowerCase() => convert into lowercase 
 
 
-// trim() => remove space from start and end 
-
-String city = " jaipur course ";
-System.out.println(city.trim());    
-System.out.println(city.length());
-
-System.out.println(city.strip());
-System.out.println(city.length());
+// System.out.println(subject.toLowerCase());
 
 
-// equals() => compare two strings by their content 
+// // trim() => remove space from start and end 
 
-String a = "java";
-String b = "JAVA";
+// String city = " jaipur course ";
+// System.out.println(city.trim());    
+// System.out.println(city.length());
 
-System.out.println(a.equals(b));
-
-// equalsIgnoreCase() => avoid uppercase and lowercase differences 
-
-System.out.println(a.equalsIgnoreCase(b));
-
-// contains => check the characer is available or not 
+// System.out.println(city.strip());
+// System.out.println(city.length());
 
 
-String course = "java full stack";
-System.out.println(course.contains("full"));
+// // equals() => compare two strings by their content 
 
-System.out.println(course.contains("python"));
+// String a = "java";
+// String b = "JAVA";
 
+// System.out.println(a.equals(b));
 
+// // equalsIgnoreCase() => avoid uppercase and lowercase differences 
 
-// startsWith() => start with this 
-// endsWith() => end with this 
+// System.out.println(a.equalsIgnoreCase(b));
 
-String email = "student@gmail.com";
-
-System.out.println(email.startsWith("suman"));
-System.out.println(email.endsWith(".com"));
+// // contains => check the characer is available or not 
 
 
-// indexOf => to find the endex 
-System.out.println(email.indexOf("m"));
+// String course = "java full stack";
+// System.out.println(course.contains("full"));
 
-// lastIndexOf => last index 
-
-System.out.println(email.lastIndexOf("m"));
-
-// substring => portion of the string 
-
-System.out.println(email.substring(8));
-
-// substring(startindex ,  lastindex);
-
-System.out.println(email.substring(7 , 16));
-
-// replace => 
-
-    System.out.println(email.replace("student" , "suman"));
+// System.out.println(course.contains("python"));
 
 
-    // split => break a string into mutliple parts 
 
-    String data = "java,python,react,node";
-    String[] result = data.split(",");
+// // startsWith() => start with this 
+// // endsWith() => end with this 
 
-    for (int i=0; i<result.length; i++) {
-        System.out.println(result[i]);
-    }
+// String email = "student@gmail.com";
+
+// System.out.println(email.startsWith("suman"));
+// System.out.println(email.endsWith(".com"));
 
 
-    // isEmpty () , isBlack()
+// // indexOf => to find the endex 
+// System.out.println(email.indexOf("m"));
 
-    String c = "";
-    String d = "    ";
+// // lastIndexOf => last index 
 
-    System.out.println(c.isEmpty());
-    System.out.println(d.isEmpty());
-    System.out.println(d.isBlank());
-    System.out.println(c.isBlank());
+// System.out.println(email.lastIndexOf("m"));
+
+// // substring => portion of the string 
+
+// System.out.println(email.substring(8));
+
+// // substring(startindex ,  lastindex);
+
+// System.out.println(email.substring(7 , 16));
+
+// // replace => 
+
+//     System.out.println(email.replace("student" , "suman"));
+
+
+//     // split => break a string into mutliple parts 
+
+//     String data = "java,python,react,node";
+//     String[] result = data.split(",");
+
+//     for (int i=0; i<result.length; i++) {
+//         System.out.println(result[i]);
+//     }
+
+
+//     // isEmpty () , isBlack()
+
+//     String c = "";
+//     String d = "    ";
+
+//     System.out.println(c.isEmpty());
+//     System.out.println(d.isEmpty());
+//     System.out.println(d.isBlank());
+//     System.out.println(c.isBlank());
+
+
+
+// StringBuilder => it is mutable sequence of character 
+
+
+StringBuilder sb = new StringBuilder("java");
+sb.append(" programming ");
+sb.insert(0, "core");
+sb.replace(0, 4," advanced");
+sb.delete(8, 12);
+
+System.out.println(sb);
+
+
+// insert => insert text at a position 
+// delete() => delete a range 
+// reverse() => reverse the content 
+// replca() => replace a range 
+// length() => return current length 
+
+
+
+// String pool , and Heap memory 
+
+
+// String pool is a special area associated with heap memory where java maintains reusable string literals 
+// it main purpose to a avoid duplicate string objects 
+
+
+
+// String s1 = "java";
+// String s2 = "java";
+// String s3 = "java";
+// String s4 = new String("java");
+
+
+// System.out.println(s1 == s2 );
+// System.out.println(s2 == s4);
+// System.out.println(s2.equals(s4));
+
+
+// intern() => it is method returns the canonical pool string for the same content 
+
+
+
+// String s5 = "java";
+// String s6 = new String("java");
+
+// String s7 = s6.intern();
+// System.out.println(s5==s6);
+
+// System.out.println(s5== s7);
+
+
+
+// String s1 = "java";
+// s1.concat( "program");
+// System.out.println(s1);
+
+
+// s1 = s1 + "program";
+// System.out.println(s1);
+
+
+// important reasons why string immutable 
+
+
+// security => used in username , file path , and configuration value 
+// string pool => immmutbale string can safely shared between mutiple refrences 
+//  thread security => multiple thread can read the same string without changing its content 
+// hashing => string hash codes can be cached because the content do not change 
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -907,6 +989,7 @@ System.out.println(email.substring(7 , 16));
 
     }
 }
+
 
 
 
