@@ -895,13 +895,13 @@ public class Main {
 // StringBuilder => it is mutable sequence of character 
 
 
-StringBuilder sb = new StringBuilder("java");
-sb.append(" programming ");
-sb.insert(0, "core");
-sb.replace(0, 4," advanced");
-sb.delete(8, 12);
+// StringBuilder sb = new StringBuilder("java");
+// sb.append(" programming ");
+// sb.insert(0, "core");
+// sb.replace(0, 4," advanced");
+// sb.delete(8, 12);
 
-System.out.println(sb);
+// System.out.println(sb);
 
 
 // insert => insert text at a position 
@@ -961,6 +961,21 @@ System.out.println(sb);
 // string pool => immmutbale string can safely shared between mutiple refrences 
 //  thread security => multiple thread can read the same string without changing its content 
 // hashing => string hash codes can be cached because the content do not change 
+
+// OOPs => Object oriented programming system 
+
+// in this programming approach are organize with classes and object 
+
+// 1. => name , roll , course , fees 
+
+// method => attendence , exam , fees 
+
+// class => it is bluePrint or template used to create object 
+// object => an object is an instance of a class 
+
+
+
+
 
 
 
