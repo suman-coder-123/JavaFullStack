@@ -163,34 +163,161 @@
 // }
 
 
-class Student {
-    String name ;
-    int age ;
-    double marks;
+// class Student {
+//     String name ;
+//     int age ;
+//     double marks;
 
-    Student() {
-        name = "children";
-        age = 0;
-        marks = 0.0;
+//     Student() {
+//         name = "children";
+//         age = 0;
+//         marks = 0.0;
+//     }
+
+//     Student(String name) {
+//         this.name = name;
+//     }
+
+//     Student(String name , int age ) {
+//         this.name = name ;
+//         this.age = age;
+//     }
+
+//     Student(String name , int age , double marks) {
+//         this.name = name;
+//         this.age = age ;
+//         this.marks = marks;
+//     }
+
+//     void display() {
+//         System.out.println(name + "  " + age + "  " + marks);
+//     }
+// }
+
+
+// /**
+//  * oop
+//  */
+// public class oop {
+
+//     public static void main(String[] args) {
+//         Student s1 = new Student();
+//         s1.display();
+
+//         Student s2 = new Student("riya");
+//         s2.display();
+
+//         Student s3 = new Student("riya" , 10);
+//         s3.display();
+
+//         Student s4 = new Student("riya" , 11 , 101);
+//         s4.display();
+//     }
+// }
+
+
+
+
+// static keyword => it means that a member belongs to the class rather than an individual object 
+
+
+
+// oops 4 main pillars 
+
+// 1. encapsulation 
+// 2. inheritance 
+// 3. abstractraction 
+// 4. polymorphism 
+
+
+// 1. encapsulation => IT means wrapping data (variable) and methods together insde a single classs and access to this data 
+
+// how to access this private data 
+// private variable 
+// public getter and setter method 
+
+
+
+
+// class Student {
+//     private String name ;
+//     private int age ;
+
+//     public void setname(String name ) {
+//         this.name = name;
+//     }
+
+//     public String getName() {
+//         return name ;
+//     }
+
+//     public void setAge(int age) {
+//         if (age >=18) {
+//             this.age = age;
+//         } else {
+//             System.out.println("invalid age ");
+//         }
+//     }
+//     public int getAge() {
+//         return  age;
+//     }
+// }
+
+
+// /**
+//  * oop
+//  */
+// public class oop {
+
+//     public static void main(String[] args) {
+//         Student s1 = new Student();
+//         s1.setname("suman");
+//         s1.setAge(22);
+
+//         System.out.println(s1.getName());
+//         System.out.println(s1.getAge());
+//         }
+// }
+
+
+
+class BankAccount {
+    private String accountHolder;
+    private double balance;
+
+    BankAccount(String accountHolder , double balance) {
+        this.accountHolder = accountHolder;
+        if (balance >=0) {
+            this.balance = balance;
+        }
     }
 
-    Student(String name) {
-        this.name = name;
+    public String getAccountHolder() {
+        return accountHolder;
     }
 
-    Student(String name , int age ) {
-        this.name = name ;
-        this.age = age;
+    public  double getbalance() {
+        return balance;
     }
 
-    Student(String name , int age , double marks) {
-        this.name = name;
-        this.age = age ;
-        this.marks = marks;
+    public void deposit(double amount) {
+        if (amount > 0) {
+            balance += amount;
+            System.out.println("deposit successfully");
+        } else {
+            System.out.println("invalid deposit amount");
+        }
     }
 
-    void display() {
-        System.out.println(name + "  " + age + "  " + marks);
+    public void withdraw(double amount) {
+        if (amount <= 0) {
+            System.out.println("invalid withdraw amount");
+        } else if (amount > balance) {
+            System.out.println("insufficient balance");
+        } else {
+            balance -=amount;
+            System.out.println("withdraw successfully");
+        }
     }
 }
 
@@ -201,16 +328,19 @@ class Student {
 public class oop {
 
     public static void main(String[] args) {
-        Student s1 = new Student();
-        s1.display();
+        BankAccount acc =new BankAccount("suman", 10000);
+        System.out.println("Name : "+  acc.getAccountHolder());
+        System.out.println("Intial balance " + acc.getbalance());
 
-        Student s2 = new Student("riya");
-        s2.display();
+        acc.deposit(2000);
 
-        Student s3 = new Student("riya" , 10);
-        s3.display();
+        System.out.println("final balance " + acc.getbalance());
 
-        Student s4 = new Student("riya" , 11 , 101);
-        s4.display();
+        acc.withdraw(4000);
+        System.out.println("final balance " + acc.getbalance());
+
+
+
+
     }
 }
