@@ -281,46 +281,337 @@
 
 
 
-class BankAccount {
-    private String accountHolder;
-    private double balance;
+// class BankAccount {
+//     private String accountHolder;
+//     private double balance;
 
-    BankAccount(String accountHolder , double balance) {
-        this.accountHolder = accountHolder;
-        if (balance >=0) {
-            this.balance = balance;
-        }
-    }
+//     BankAccount(String accountHolder , double balance) {
+//         this.accountHolder = accountHolder;
+//         if (balance >=0) {
+//             this.balance = balance;
+//         }
+//     }
 
-    public String getAccountHolder() {
-        return accountHolder;
-    }
+//     public String getAccountHolder() {
+//         return accountHolder;
+//     }
 
-    public  double getbalance() {
-        return balance;
-    }
+//     public  double getbalance() {
+//         return balance;
+//     }
 
-    public void deposit(double amount) {
-        if (amount > 0) {
-            balance += amount;
-            System.out.println("deposit successfully");
-        } else {
-            System.out.println("invalid deposit amount");
-        }
-    }
+//     public void deposit(double amount) {
+//         if (amount > 0) {
+//             balance += amount;
+//             System.out.println("deposit successfully");
+//         } else {
+//             System.out.println("invalid deposit amount");
+//         }
+//     }
 
-    public void withdraw(double amount) {
-        if (amount <= 0) {
-            System.out.println("invalid withdraw amount");
-        } else if (amount > balance) {
-            System.out.println("insufficient balance");
-        } else {
-            balance -=amount;
-            System.out.println("withdraw successfully");
-        }
+//     public void withdraw(double amount) {
+//         if (amount <= 0) {
+//             System.out.println("invalid withdraw amount");
+//         } else if (amount > balance) {
+//             System.out.println("insufficient balance");
+//         } else {
+//             balance -=amount;
+//             System.out.println("withdraw successfully");
+//         }
+//     }
+// }
+
+
+// /**
+//  * oop
+//  */
+// public class oop {
+
+//     public static void main(String[] args) {
+//         BankAccount acc =new BankAccount("suman", 10000);
+//         System.out.println("Name : "+  acc.getAccountHolder());
+//         System.out.println("Intial balance " + acc.getbalance());
+
+//         acc.deposit(2000);
+
+//         System.out.println("final balance " + acc.getbalance());
+
+//         acc.withdraw(4000);
+//         System.out.println("final balance " + acc.getbalance());
+
+
+
+
+//     }
+// }
+
+
+
+
+
+
+// Inheritance => inheritance is a mechanism in java through wgich one class can acquie the proerties and method of another class 
+
+// parent class => base class 
+// child class => derived class
+
+
+// types of inheritance 
+
+// 1. single inheritance => a => b
+// 2. multiple inheritance => a => c <= b 
+// 3. multilevel inheritance => a -> b -> c 
+// 4. hierarchical inheritance => a -> b , c , d 
+// 5. hybrid inheritance =>   a-> b -> d
+//                            c -> d 
+
+
+// class Person {
+//     String name ;
+//     int age ;
+
+//     void displayPerson() {
+//         System.out.println("Name : " + name);
+//         System.out.println("Age : " + age);
+//     }
+// }
+
+// class Student extends  Person {
+//     int roll ;
+//     String course;
+
+//     void display() {
+//         System.out.println("Roll no : " + roll);
+//         System.out.println("Course : " + course);
+//     }
+// }
+
+
+// /**
+//  * oop
+//  */
+// public class oop {
+
+//     public static void main(String[] args) {
+//         Student s1 = new Student();
+
+//         s1.name = "suman";
+//         s1.age = 12;
+//         s1.roll = 1234;
+//         s1.course = "java";
+
+
+//         s1.displayPerson();
+//         s1.display();
+//     }
+// }
+
+
+
+
+// class Person {
+//     void personDetail() {
+//         System.out.println("i am a person");
+//     }
+// }
+
+// class Student extends Person {
+//     void StudentDetails(){
+//         System.out.println("i am student");
+//     }
+// }
+
+
+// class collegeStd extends  Student{
+//     void collegeStudent() {
+//         System.out.println("i am college std ");
+//     }
+// }
+
+
+
+// /**
+//  * oop
+//  */
+// public class oop {
+
+//     public static void main(String[] args) {
+//         collegeStd cs = new collegeStd();
+
+//         cs.personDetail();
+//         cs.StudentDetails();
+//         cs.collegeStudent();
+//     }
+// }
+
+
+
+
+// class employee {
+//     void login() {
+//         System.out.println("employee logged in");
+//     }
+// }
+
+// class developer extends  employee{
+//     void writecode() {
+//         System.out.println("developer writing code");
+//     }
+// }
+
+// class Trainer extends employee{
+//     void teach() {
+//         System.out.println("trainer is teaching java");
+//     }
+// }
+
+
+// /**
+//  * oop
+//  */
+// public class oop {
+
+//     public static void main(String[] args) {
+//         developer d = new developer();
+//         d.login();
+//         d.writecode();
+
+//         Trainer t = new Trainer();
+//         t.login();
+//         t.teach();
+//     }
+// }
+
+
+
+
+// parent 1    parent 2 
+//       child 
+
+// class a ()
+
+// class b {}
+
+// class c extends a , b {}
+
+
+
+// the super keyword => it refers to the immediate parent class   of the current object 
+
+
+
+
+// class Parent {
+//     String name = "parent class ";
+
+//     Parent(String name ) {
+//         System.out.println("Person : " + name);
+//     }
+//     void show () {
+//         System.out.println("parent show method ");
+//     }
+// }
+
+// class child extends Parent {
+//     String name = "child class";
+
+//     child() {
+//         super("suman");
+//         System.out.println("student constructor");
+//     }
+
+//     void show() {
+//         System.out.println("child show method");
+//     }
+
+//     void display() {
+//         System.out.println(name);
+//         System.out.println(super.name);
+//         show();
+//         super.show();
+//     }
+    
+// }
+
+
+// /**
+//  * oop
+//  */
+// public class oop {
+
+//     public static void main(String[] args) {
+//         child c = new child();
+//         c.display();
+//     }
+// }
+
+
+
+// interface Login{
+//     void login();
+// }
+
+// interface Payment{
+//     void makePayment();
+// }
+
+
+// class Customer implements Login , Payment {
+//     public void login() {
+//         System.out.println("customer logged in");
+//     }
+//     public void makePayment() {
+//         System.out.println("payment successfully ");
+//     }
+// }
+
+
+// /**
+//  * oop
+//  */
+// public class oop {
+
+//     public static void main(String[] args) {
+//         Customer c = new Customer();
+//         c.login();
+//         c.makePayment();
+//     }
+// }
+
+
+class Person {
+    void personDetail() {
+        System.out.println("person detals");
     }
 }
 
+class Student extends Person{
+    void StudentDetails() {
+        System.out.println("student details");
+    }
+}
+
+interface sports {
+    void play();
+}
+
+interface exam {
+    void givenexam();
+}
+
+class collegeStudent extends Student implements sports , exam{
+    public void play() {
+        System.out.println("playing creckit");
+    }
+
+    public void givenexam() {
+        System.out.println("giving java exam");
+    }
+
+    void collegeStd() {
+        System.out.println("college student details");
+    }
+}
 
 /**
  * oop
@@ -328,19 +619,12 @@ class BankAccount {
 public class oop {
 
     public static void main(String[] args) {
-        BankAccount acc =new BankAccount("suman", 10000);
-        System.out.println("Name : "+  acc.getAccountHolder());
-        System.out.println("Intial balance " + acc.getbalance());
+        collegeStudent cs = new collegeStudent();
 
-        acc.deposit(2000);
-
-        System.out.println("final balance " + acc.getbalance());
-
-        acc.withdraw(4000);
-        System.out.println("final balance " + acc.getbalance());
-
-
-
-
+        cs.personDetail();
+        cs.StudentDetails();
+        cs.play();
+        cs.givenexam();
+        cs.collegeStd();
     }
 }
