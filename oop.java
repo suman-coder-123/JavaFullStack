@@ -579,37 +579,194 @@
 // }
 
 
-class Person {
-    void personDetail() {
-        System.out.println("person detals");
+// class Person {
+//     void personDetail() {
+//         System.out.println("person detals");
+//     }
+// }
+
+// class Student extends Person{
+//     void StudentDetails() {
+//         System.out.println("student details");
+//     }
+// }
+
+// interface sports {
+//     void play();
+// }
+
+// interface exam {
+//     void givenexam();
+// }
+
+// class collegeStudent extends Student implements sports , exam{
+//     public void play() {
+//         System.out.println("playing creckit");
+//     }
+
+//     public void givenexam() {
+//         System.out.println("giving java exam");
+//     }
+
+//     void collegeStd() {
+//         System.out.println("college student details");
+//     }
+// }
+
+// /**
+//  * oop
+//  */
+// public class oop {
+
+//     public static void main(String[] args) {
+//         collegeStudent cs = new collegeStudent();
+
+//         cs.personDetail();
+//         cs.StudentDetails();
+//         cs.play();
+//         cs.givenexam();
+//         cs.collegeStd();
+//     }
+// }
+
+
+
+// polymorphism  => it means one thing having multiple forms 
+
+// types of polymorphism 
+// 1. complie-time polymorphism  => method overloading 
+// 2. runtime polymorphism  => method overriding 
+
+
+// 1. compile time => the same method name but different parameters lists ,
+//  no of parameters
+//  type of parameters
+//  order of parameters types 
+
+// class calculator {
+//     int add(int a , int b) {
+//         return a + b;
+//     }
+
+//     int add(int a , int b , int c ) {
+//         return a + b+ c;
+//     }
+// }
+
+// /**
+//  * oop
+//  */
+// public class oop {
+
+//     public static void main(String[] args) {
+//         calculator c = new calculator();
+
+//         System.out.println(c.add(10, 30 , 40));
+//     }
+// }
+
+
+// class calculator {
+//     int add(int a , int b) {
+//         return a + b;
+//     }
+
+//     double add (double a , double b) {
+//         return a + b;
+//     }
+
+//     String add(String a , String b) {
+//         return a + b;
+//     }
+// }
+
+// /**
+//  * oop
+//  */
+// public class oop {
+
+//     public static void main(String[] args) {
+//         calculator c = new calculator();
+//         System.out.println(c.add(10, 20));
+//         System.out.println(c.add(99.8,12.4));
+//         System.out.println(c.add("java ", "programmig"));
+//     }
+// }
+//class student {
+    // void display(String name , int age) {
+    //     System.out.println(name + " " + age);
+    // }
+
+    // void display(int age , String name) {
+    //     System.out.println(age + " " + name);
+    // }
+
+
+
+
+    // int show () {
+    //     return 10;
+    // }
+
+    // double show() {
+    //     return 10.9;
+    // }
+    
+//}
+
+/**
+ * oop
+ */
+// public class oop {
+
+//     public static void main(String[] args) {
+//         student s = new student();
+        // s.display(123, "suman");
+        // s.display("siya", 23);
+//     }
+// }
+
+
+
+// rules method overloading 
+
+// 1. same method name , different parameter 
+// 2. changing only return type is not method overloading 
+// 3. overloading can happen in same class or an inherited class 
+// 4. static method can also be overloading
+// 5. constructor can also be overloaded 
+
+
+
+
+// runtime polymorphism => method overriding => when a child class provides its own implements of a method already defined in a parent class , it is called method overriding
+
+
+
+// rules 
+// 1. parent and child classes must have inheritance relationship 
+// 2. the method name must be same 
+// 3. parameter list must be same 
+// 4. the return type must be same 
+// 5. overriding method cannot reduce the visibility of parent method 
+
+
+class Employee {
+    void work() {
+        System.out.println("employee is working");
     }
 }
 
-class Student extends Person{
-    void StudentDetails() {
-        System.out.println("student details");
+class developer extends  Employee {
+    void work() {
+        System.out.println("developer is writing code ");
     }
 }
 
-interface sports {
-    void play();
-}
 
-interface exam {
-    void givenexam();
-}
-
-class collegeStudent extends Student implements sports , exam{
-    public void play() {
-        System.out.println("playing creckit");
-    }
-
-    public void givenexam() {
-        System.out.println("giving java exam");
-    }
-
-    void collegeStd() {
-        System.out.println("college student details");
+class Trainer extends  Employee{
+    void work () {
+        System.out.println("trainer is teaching java");
     }
 }
 
@@ -619,12 +776,18 @@ class collegeStudent extends Student implements sports , exam{
 public class oop {
 
     public static void main(String[] args) {
-        collegeStudent cs = new collegeStudent();
+        Employee e ;
 
-        cs.personDetail();
-        cs.StudentDetails();
-        cs.play();
-        cs.givenexam();
-        cs.collegeStd();
+        e = new developer();
+        e.work();
+
+
+        e = new Trainer();
+        e.work();
+
+        e = new Employee();
+        e.work();
+
+
     }
 }
